@@ -2,6 +2,8 @@
 
 **Every message, understood.** A privacy-first Android app that makes sense of your SMS and notifications.
 
+**🔗 [Visit the website: notiflow-web.vercel.app](https://notiflow-web.vercel.app/)**
+
 ![Notiflow](screenshots/cover.png)
 
 ## The problem
