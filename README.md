@@ -7,6 +7,13 @@
 ## The problem
 Bank alerts, bills, bookings and scam messages pile up together, and important ones get missed.
 
+## Highlights
+- **Safe to spend:** what you can spend today without missing a bill before salary day
+- **Balance forecast** up to payday
+- **Upcoming debits:** UPI AutoPay, EMIs, card bills and subscriptions in date order
+- **Credit cards:** bill, minimum due, due date and limit used
+- **Lent and owed:** tracks UPI money to friends until it is paid back
+
 ## What it does
 - **Sorts messages** into categories on the phone
 - **Tracks money** in and out, with budgets and subscriptions
@@ -14,6 +21,19 @@ Bank alerts, bills, bookings and scam messages pile up together, and important o
 - **Reminds you** about bills, renewals and refunds
 - **Creates daily and weekly Excel reports** that you share on WhatsApp
 - **Learns** from your corrections
+
+## Everyday tools
+- Scam check that explains why a message looks risky
+- Morning brief with what is due
+- Monthly dues such as rent or school fees, with reminders
+- Ask about your spending, answered on the phone
+- App lock, quiet hours and light or dark themes
+
+## How it works
+```mermaid
+flowchart LR
+    A[SMS and allowed notifications] --> B[Sorted on your phone] --> C[Money, bills and alerts] --> D[Reports you choose to share]
+```
 
 ## Privacy
 - Message analysis happens on your phone
@@ -25,7 +45,9 @@ Bank alerts, bills, bookings and scam messages pile up together, and important o
 Kotlin, Jetpack Compose, React, Vite, Supabase, Clerk, GitHub Actions
 
 ## Status
-In development, distributed as an Android APK. A family beta and v1.0 are next.
+Latest version: **v0.11.0**, distributed as an Android APK (not yet on Google Play). An account is optional.
+
+**Next:** automatic WhatsApp summaries, a Google Play build, a family beta and v1.0.
 
 ---
 The source code is private. © 2026 Srinivas K M. All rights reserved.
